@@ -18,7 +18,14 @@ $google-fonts: unquote("Montserrat:400,700,700i|Varela+Round");
 @import 'base/settings';
 @import 'base/mixins';
 @import 'foundation';
-@import 'motion-ui';
+// Foundation's prototype utilities define a `position()` mixin that shadows
+// Bourbon's (used in components/_hero.scss). Re-import Bourbon's addon last so
+// its definition wins.
+@import 'bourbon/addons/position';
+// Reference Motion UI's Sass entry by relative path: its package `main` points
+// at JS, so Vite's bare-specifier resolver can't find a stylesheet entry. A
+// relative path is passed straight to Sass, bypassing package resolution.
+@import '../../../node_modules/motion-ui/src/motion-ui';
 
 @include foundation-global-styles;
 // @include foundation-grid;
