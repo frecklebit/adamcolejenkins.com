@@ -1,0 +1,26 @@
+// Accessibility helpers
+// adamcolejenkins.com
+
+// Skip link: hidden until focused, then pinned to the top-left.
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  z-index: 1100;
+  padding: 0.5rem 1rem;
+  background: $secondary-color;
+  color: #fff;
+  border-radius: 0 0 4px 0;
+
+  &:focus {
+    left: 0;
+  }
+}
+
+// Visible focus styling for keyboard users.
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid $primary-color;
+  outline-offset: 2px;
+}

@@ -1,0 +1,45 @@
+// Skill meters & dots (data-driven, replacing the old Snap.svg renderings)
+// adamcolejenkins.com
+
+.skills__list {
+  width: 100%;
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+// Horizontal percentage meter (skills section).
+.meter {
+  width: 100%;
+  height: 0.75rem;
+  background: rgba($secondary-color, 0.12);
+  border-radius: 999px;
+  overflow: hidden;
+
+  &__fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.6s ease;
+  }
+}
+
+// Dot meter (resume skills, 1–5).
+.dots {
+  display: inline-flex;
+  gap: 5px;
+
+  &__dot {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 2px solid $primary-color;
+
+    &--filled {
+      background: $primary-color;
+    }
+
+    &--empty {
+      background: transparent;
+    }
+  }
+}

@@ -75,6 +75,7 @@ $google-fonts: unquote("Montserrat:400,700,700i|Varela+Round");
 
 // Base
 @import 'base/typography';
+@import 'base/a11y';
 
 // Custom animations
 @import 'animations/keyframes';
@@ -89,6 +90,8 @@ $google-fonts: unquote("Montserrat:400,700,700i|Varela+Round");
 @import 'components/resume';
 @import 'components/sections';
 @import 'components/skills';
+@import 'components/meters';
+@import 'components/modal';
 
 // Custom elements
 @import 'elements/buttons';

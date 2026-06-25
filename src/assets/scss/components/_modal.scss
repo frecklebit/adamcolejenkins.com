@@ -1,0 +1,39 @@
+// Accessible resume modal (replaces Foundation Reveal)
+// adamcolejenkins.com
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 1rem;
+  overflow-y: auto;
+  background: rgba($secondary-color, 0.7);
+
+  // Printing always uses the dedicated .show-for-print copy.
+  @media print {
+    display: none;
+  }
+}
+
+.modal {
+  width: 100%;
+  max-width: 62rem;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 4px;
+  outline: none;
+}
+
+.resume__toolbar {
+  button {
+    padding: 0.5rem 0.75rem;
+    border: 0;
+    background: none;
+    color: inherit;
+    font-size: 1.25rem;
+    cursor: pointer;
+  }
+}
