@@ -98,3 +98,6 @@ $google-fonts: unquote("Montserrat:400,700,700i|Varela+Round");
 @import 'elements/social-icons';
 @import 'elements/table-list';
 @import 'elements/testimonials';
+
+// Accessibility contrast overrides (imported last to win the cascade)
+@import 'base/a11y-contrast';
