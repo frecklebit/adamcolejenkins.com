@@ -22,7 +22,9 @@
   width: 100%;
   max-width: 62rem;
   margin: 2rem auto;
-  background: #fff;
+  padding: 1.5rem;
+  // The resume is designed as light text on the dark brand colour.
+  background: $secondary-color;
   border-radius: 4px;
   outline: none;
 }

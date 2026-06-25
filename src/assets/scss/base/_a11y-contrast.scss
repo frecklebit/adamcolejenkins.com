@@ -26,3 +26,22 @@ a.button,
 .footer {
   color: $footer-text-accessible;
 }
+
+// Resume renders on the dark modal background; lift its dimmest tokens (dates
+// and section headers) so they clear AA against the dark panel.
+.resume {
+  p.small {
+    color: #aab6b9;
+  }
+
+  &__header {
+    color: #c4ccce;
+  }
+
+  // Salmon name/company headings need a touch more lightness to clear 4.5:1
+  // against the dark panel (the base #db8c6e lands at 4.47:1).
+  .header__text h2,
+  &__experience__item--left h4 {
+    color: #e6a184;
+  }
+}
