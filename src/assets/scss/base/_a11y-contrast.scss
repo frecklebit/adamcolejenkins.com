@@ -1,0 +1,47 @@
+// WCAG AA contrast overrides
+// The original brand palette uses a light salmon ($primary-color #db8c6e) and a
+// muted slate ($medium-gray #879da3) as TEXT, both of which fall below the 4.5:1
+// AA threshold. These overrides darken those hues only where they are used as
+// foreground text, leaving fills and the overall look intact.
+
+$muted-text-accessible: #4f6369; // ~4.7:1 on white (was #879da3 @ 2.8:1)
+$primary-text-accessible: #a8522f; // ~4.8:1 on white (was #db8c6e @ 2.5:1)
+$footer-text-accessible: #b6c1c4; // light on $secondary-color dark bg
+
+// Muted secondary text.
+.section__header .subheader,
+.tags > li > span,
+.testimonial__cite,
+cite {
+  color: $muted-text-accessible;
+}
+
+// Salmon used as text / links / outline-button labels.
+a.button,
+.about__facts__education h4 {
+  color: $primary-text-accessible;
+}
+
+// Footer copyright on the dark footer background.
+.footer {
+  color: $footer-text-accessible;
+}
+
+// Resume renders on the dark modal background; lift its dimmest tokens (dates
+// and section headers) so they clear AA against the dark panel.
+.resume {
+  p.small {
+    color: #aab6b9;
+  }
+
+  &__header {
+    color: #c4ccce;
+  }
+
+  // Salmon name/company headings need a touch more lightness to clear 4.5:1
+  // against the dark panel (the base #db8c6e lands at 4.47:1).
+  .header__text h2,
+  &__experience__item--left h4 {
+    color: #e6a184;
+  }
+}

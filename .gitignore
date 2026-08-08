@@ -4,3 +4,12 @@ npm-debug.log
 bower_components
 *.swp
 build
+
+# Vite build output (deployed via GitHub Actions, no longer committed)
+docs
+
+# Test / tooling artifacts
+coverage
+test-results
+playwright-report
+.vite
