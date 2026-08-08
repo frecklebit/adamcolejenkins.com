@@ -17,7 +17,7 @@ const closeResume = () => (resumeOpen.value = false)
 <template>
   <a class="skip-link" href="#content">Skip to content</a>
 
-  <main id="content" class="content">
+  <main id="content" class="content" tabindex="-1">
     <HeroSection @open-resume="openResume" />
     <ExperienceSection />
     <SkillsSection />

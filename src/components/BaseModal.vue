@@ -63,6 +63,9 @@ watch(
       previouslyFocused?.focus()
     }
   },
+  // Also run for a modal that is mounted already-open, so the focus trap,
+  // background inert, and scroll lock still apply.
+  { immediate: true },
 )
 
 onBeforeUnmount(() => {

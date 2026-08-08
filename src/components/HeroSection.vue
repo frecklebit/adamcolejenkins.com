@@ -22,7 +22,8 @@ useTypedHeadline(typedTarget, lang.hero.words)
 
         <h1 class="headline">
           <span class="intro">{{ lang.hero.intro }}</span>
-          <span ref="typedTarget" class="headline__typed" aria-live="polite">{{
+          <span class="show-for-sr">{{ lang.hero.words[0] }}</span>
+          <span ref="typedTarget" class="headline__typed" aria-hidden="true">{{
             lang.hero.words[0]
           }}</span>
         </h1>
